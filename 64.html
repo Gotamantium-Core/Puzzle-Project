@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level 3</title>
+    <style>
+        body {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: #2e323c;
+            color: aliceblue;
+        }
+        .text-area {
+            background-color: #2e323c;
+            color: aliceblue;
+            margin: 100px;
+            font-family: 'Courier New', Courier, monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+        .gallery {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px; /* space between images */
+        justify-items: center;
+        align-items: center;
+        margin-top: 40px;
+        }
+
+        .gallery img {
+        width: auto;
+        height: auto;
+        border: 2px solid aliceblue;
+        border-radius: 8px;
+        transition: transform 0.5s ease-in-out;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.01);
+            cursor: pointer;
+        }
+
+    </style>
+</head>
+<body>
+    <!--Hah! I thought I'd find you here. To progress, do the same as before. replace the '64' with your final answer in the URL-->
+    <!--I hope you didn't forget what level 1 taught you...-->
+    <!--HINT: See those images? You can download them!-->
+    <div class="text-area">
+        
+        <h1>Level 3</h1>
+        <p>Dave: Welcome to my art exhibition</p>
+        <p><small>Good job solving that one. Now let's get meta and relax for a while</small></p>
+        <div class="gallery">
+            <img src="clue1.png" alt="1">
+            <img src="clue2.png" alt="2">
+            <img src="clue3.png" alt="3">
+            <img src="clue4.png" alt="4">
+        </div>
+
+        <p>I'm so wEiRd aNd qUiRKy aren't I? Did you know I'm also an author/creator?</p>
+
+        <p>Alright enough yapping. You still have to solve this level after all</p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    background-color: #2e323c;
+    color: aliceblue;
+}
+
+button {
+    padding: 12px 18px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+    background-color: #2e323c;
+    color: aliceblue;
+    border: 2px solid aliceblue;
+    border-radius: 4px;
+    transition: ease-in-out 0.2s;
+}
+
+button:hover {
+    background-color: #15171c;
+}
+
+.text-area {
+    background-color: #2e323c;
+    color: aliceblue;
+    margin: 100px;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.spacer {
+    aspect-ratio: 900/300;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.layer1 {
+    background-image: url('layered-waves-haikei\(1\).svg');
+}
+
+.flip {
+    transform: rotate(180deg); 
+}

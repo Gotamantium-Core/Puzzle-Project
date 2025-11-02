@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level 1</title>
+    <style>
+        body {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: #2e323c;
+            color: aliceblue;
+        }
+        .text-area {
+            background-color: #2e323c;
+            color: aliceblue;
+            margin: 100px;
+            font-family: 'Courier New', Courier, monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+       .input-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px; /* adds space between input and button */
+}
+
+.input-container input, button {
+    padding: 12px 18px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+    background-color: #2e323c;
+    color: aliceblue;
+    border: 2px solid aliceblue;
+    border-radius: 4px;
+    transition: ease-in-out 0.2s;
+}
+
+.input-container button:hover {
+  background-color: #15171c;
+}
+
+    </style>
+</head>
+<body>
+    <!--Nothing to see here, move on-->
+    <div class="text-area">
+        <h2>Welcome to the Puzzle</h2>
+        <p>Remember to have fun!</p>
+
+        <h1>Level 1</h1>
+        <p>Dave: Have you heard of the binary system? It works on 0s and 1s only and it's pretty cool. But what if we made something else called the 'trinary' system? lol</p>
+        <p>Dave's Cousin: SHE SAID SHE WAS 1100. ZAMN!</p>
+        <div class="input-container">
+            <input id="answer" type="text" placeholder="Enter your answer...">
+            <button onclick="checkAnswer()">Submit</button>
+        </div>
+        <p id="response"></p>  
+        <p><small>HINT: trinary is not a real word. I think he's referring to base-3 maybe?</small></p> 
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
